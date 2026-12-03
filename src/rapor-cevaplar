@@ -1,0 +1,7 @@
+arr[i]: Dizide i. elemana erişmek -->
+ArrayList.add(x): Listenin sonuna eleman eklemek -->
+ArrayList.add(0, x): Listenin başına eleman eklemek -->
+ArrayList.contains(x): Listede bir elemanın olup olmadığını aramak -->
+LinkedList.get(i): Bağlı listede i. elemana erişmek -->
+İç içe iki for döngüsü --> O(n^2)
+İkili arama (binary search) -->
