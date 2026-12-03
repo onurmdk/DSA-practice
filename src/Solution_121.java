@@ -26,7 +26,9 @@ public class Solution_121 {
         }
         return maxKar;
     }
-    public int maxProfit(int[] prices){// O(n)
+    // Zaman O(n) Alan O(1) Her zaman sadece 4 degisken olusturuyoruz.
+    // Bu problemde max kari hesapladik. Dizide gezip o ana kadarki en ucuz fiyat mi diye kontrol ediyoruz ardindan kari hesaplayip maxKar ile kiyasliyoruz.
+    public int maxProfit(int[] prices){
         int maxKar = 0;
         int kar = 0;
         int enUcuz = prices[0];
